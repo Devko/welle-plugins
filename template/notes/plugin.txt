@@ -1,0 +1,7 @@
+WELLE PLUGIN 1
+NAME = SMALL TWIN
+KIND = NOTES
+FILE = plugin.clap
+CLAP = org.example.small-twin
+KNOB 1 = 0 INTERVAL
+KNOB 2 = 1 LEVEL

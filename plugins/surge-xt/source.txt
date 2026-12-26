@@ -1,0 +1,5 @@
+VERSION = 1.4.0
+SOURCE = https://github.com/surge-synthesizer/surge
+COMMIT = 93d4e2b14cdb7c1cef254d29bf61af690d17d1ca
+LICENCE = GPL-3.0-or-later
+ABOUT = Three oscillators, wavetables, FM and effects, with 156 of its factory sounds

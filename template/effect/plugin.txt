@@ -1,0 +1,9 @@
+WELLE PLUGIN 1
+NAME = SMALL ECHO
+KIND = EFFECT
+FILE = plugin.clap
+CLAP = org.example.small-echo
+KNOB 1 = 0 TIME
+KNOB 2 = 1 FEEDBACK
+KNOB 3 = 2 TONE
+KNOB 4 = 3 MIX
