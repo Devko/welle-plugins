@@ -49,7 +49,7 @@ ENV MY_DATA = share              a variable that names a folder of yours, if it 
 ```
 
 `build/host list plugin.clap` prints the parameters as KNOB lines. Put what a player turns most on 1 to 8: those are on the
-first page.
+first page. Knobs named CUTOFF, RESONANCE, FILTER ENV and FILTER DEC, or ATTACK, DECAY, SUSTAIN and RELEASE, are drawn as a curve.
 
 **sounds.txt**, a line a sound, at most 200 (WELLE shows at most 16 sounds of all EFFECT plug-ins together, and 16 of all NOTES):
 
