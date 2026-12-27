@@ -1,7 +1,7 @@
 # The list
 
 A player gets plug-ins from the list in FILES. WELLE takes nothing that is not signed, and only WELLE's maker signs. A
-plug-in that is not on the list still runs from the stick.
+plug-in that is not on the list still runs from the stick when its folder is copied there by hand; WELLE marks it “unchecked”.
 
 ## What has to be true
 
