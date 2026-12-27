@@ -1,0 +1,12 @@
+diff --git a/source/debugger/MemoryLogger.h b/source/debugger/MemoryLogger.h
+index b2f8f44..2f1d7dd 100644
+--- a/source/debugger/MemoryLogger.h
++++ b/source/debugger/MemoryLogger.h
+@@ -90,7 +90,6 @@ private:
+     }
+ 
+     void logMessage(const juce::String& message) override {
+-        std::cout << message << std::endl;
+ 
+         const juce::ScopedLock lock(mMutex);
+         mLog.add(message);
