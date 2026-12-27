@@ -1,0 +1,5 @@
+VERSION = 1.1.1
+SOURCE = https://github.com/asb2m10/dexed
+COMMIT = c314161a25409519dcb9eb15011273f6f554dde1
+LICENCE = GPL-3.0-only
+ABOUT = Six-operator FM, with 47 sounds made for WELLE

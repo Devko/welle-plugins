@@ -1,0 +1,5 @@
+VERSION = 1.1.2
+SOURCE = https://github.com/surge-synthesizer/OB-Xf
+COMMIT = cce070fdbe5767f73bf7bb646704f4f0a671d020
+LICENCE = GPL-3.0-or-later
+ABOUT = An analogue polysynth with two oscillators and a multimode filter, with 184 of its own sounds
