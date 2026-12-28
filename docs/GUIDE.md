@@ -16,7 +16,7 @@
 
 | KIND | Where | Knobs |
 |---|---|---|
-| `SYNTH` | the machine CLAP SYNTH on a track | 15 |
+| `SYNTH` | the machine CLAP SYNTH on a track | 15 quick knobs, and every parameter on ALL |
 | `EFFECT` | PLUG-IN in any effect slot: track, group, return, master | 6 |
 | `NOTES` | PLUG-IN in a track's MIDI FX, one a track | 2 |
 
@@ -61,6 +61,40 @@ WARM PAD  | presets/warm pad.state  | 0.2000 0.8000 0.7000
 The name has at most 17 characters. The file is a preset your plug-in loads (the CLAP preset-load extension), or a state it
 saved; none is how it starts. The numbers are where the knobs stand in that sound, 0 to 1. Leave them out and let
 `build/host sounds my-synth` write them.
+
+## Your parameters become pages
+
+On WELLE a player reaches every parameter of a synth, not only the 15 on the knobs. **You draw no pages.** WELLE reads the
+parameters' names and modules from the plug-in and makes the pages itself: a map of the groups, eight parameters at a time on
+the eight knobs, a search by letters. It needs WELLE 0.2.0-dev39 and PLUG-IN SUPPORT 2, or newer.
+
+- **The `KNOB` lines are the quick knobs it starts with**: 1 to 8 on SOUND, 9 to 15 on MORE. A player can put any other parameter
+  there. Steps, scenes, macros and LFOs reach the quick knobs only, so give them what is worth moving.
+- This is for `SYNTH`. An `EFFECT` keeps its 6 knobs, a `NOTES` plug-in its 2; their other parameters are not reached.
+
+**What makes good pages**
+
+| In the plug-in | On the page |
+|---|---|
+| `module` of the parameter, such as `Osc 1` or `Filter` | The group. Of a path such as `Voice/Osc 1` only the last part counts |
+| No `module` | Group GENERAL |
+| More than 12 parameters in one module | Split by the names' first words, where six or more begin alike: `LFO 1 Rate`, `LFO 1 Shape`, ... become a group LFO 1 |
+| `name`: `Filter Cutoff` in the module `Filter` | Cutoff. The group's name is not repeated |
+| The order of the parameters | The order on the page. Put what belongs together next to each other |
+| Attack, Decay, Sustain and Release among the same eight | Drawn as an envelope |
+| `CLAP_PARAM_IS_STEPPED` | A choice, turned place by place. Without it an effect's type is a knob with 1000 values |
+| `value_to_text` | What the player reads. Short, with the unit: `192 Hz`, `Sine` |
+| The text `-` | Not in use now: greyed out. Good for the values of an effect that is off |
+| `CLAP_PARAM_IS_HIDDEN`, `IS_READONLY`, `IS_BYPASS` | Not shown |
+
+- **Lengths:** a group's name has at most 15 characters, a parameter's 31. At most 1024 parameters in 128 groups.
+- **Ids never change.** Projects and presets store a parameter by its CLAP id, not by its name or place.
+- **A parameter that changes others**, such as an effect's type, may give them new values and names. Report the new names with
+  `clap_host_params.rescan`. WELLE sends the type first and the player's own values after it.
+- A player's changes are kept beside your sound: a track holds up to 64 of them.
+- `value_to_text` is asked often, on the main thread. Keep it quick.
+
+To see how your parameters are grouped, open the synth on WELLE: **PLUG-IN**, and **PLUG-IN** again.
 
 ## Build
 
