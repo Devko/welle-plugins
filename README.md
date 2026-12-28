@@ -1,6 +1,6 @@
 # Plug-ins for WELLE
 
-[WELLE](https://welle.einblick.dev) is firmware that turns a Maschine+ into a groovebox of its own. It plays
+[WELLE](https://welle.einblick.dev) is alternative firmware for the Maschine+. It plays
 [CLAP](https://cleveraudio.org) plug-ins: synths, effects and MIDI effects. This repository has what you need to make one,
 and the plug-ins that are on WELLE's list.
 
