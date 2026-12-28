@@ -4,8 +4,8 @@
 [CLAP](https://cleveraudio.org) plug-ins: synths, effects and MIDI effects. This repository has what you need to make one,
 and the plug-ins that are on WELLE's list.
 
-> **State, 27 December 2026: in development.** No released version of WELLE plays plug-ins yet, and it has not been tried
-> on a Maschine+. The format may still change.
+> **State, 28 December 2026: in development.** The DEV builds play plug-ins, and Surge XT, OB-Xf and Dexed have run on one
+> Maschine+. The format may still change.
 
 ## Make one
 
