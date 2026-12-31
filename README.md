@@ -7,6 +7,12 @@ and the plug-ins that are on WELLE's list.
 > **State, 28 December 2026: in development.** The DEV builds play plug-ins, and Surge XT, OB-Xf and Dexed have run on one
 > Maschine+. The format may still change.
 
+## Feedback on WELLE
+
+[Issues](https://github.com/Devko/welle-plugins/issues) here are for everything about WELLE, not only plug-ins:
+[report a problem or ask for a feature](https://github.com/Devko/welle-plugins/issues/new/choose). Everybody can read them.
+For something that should not be public, mail [welle@einblick.dev](mailto:welle@einblick.dev).
+
 ## Make one
 
 ```sh

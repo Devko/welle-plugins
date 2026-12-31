@@ -1,0 +1,19 @@
+name: Ask for a feature
+description: Something WELLE should do, or do in a better way.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Please look through the open issues first. If somebody has asked for it already, add a thumbs up there.
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like to do?
+      description: The musical job matters more than the exact control, for example "change the bass line while the drums go on".
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today?
+      description: The way around it in WELLE, or how another instrument does it. Leave it empty if there is none.
