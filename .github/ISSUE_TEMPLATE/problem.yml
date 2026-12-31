@@ -1,0 +1,40 @@
+name: Report a problem
+description: Something in WELLE, in a plug-in, on the site or in the manual does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Everybody can read this issue and the files attached to it.
+  - type: dropdown
+    id: about
+    attributes:
+      label: What is it about?
+      options:
+        - WELLE on the Maschine+
+        - Installing or updating
+        - A plug-in, or making one
+        - The simulator in the browser
+        - The site or the manual
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did just before, what you expected, and what happened instead. Does it happen every time?
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Which build?
+      description: On the unit, BUILD on SETTINGS page 4 (UNIT). For a plug-in, its name and version too.
+      placeholder: DEV 46
+  - type: textarea
+    id: report
+    attributes:
+      label: Problem report
+      description: |
+        After a crash or a freeze: plug in a USB stick, open SETTINGS page 4 and hold SHIFT + display button 8 (REPORT) for 0.6 s.
+        Then drag `WELLE/Report/welle-report.txt` from the stick into this field. It is plain text, so you can read it before you attach it.
+        Pictures of the displays help too.

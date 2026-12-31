@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Troubleshooting
+    url: https://welle.einblick.dev/manual/troubleshooting/
+    about: Something does not sound, respond or start? The manual may have the answer.
+  - name: FAQ
+    url: https://welle.einblick.dev/faq/
+    about: STABLE or DEV, your kits and samples, updates, what WELLE needs. The mail address for what should not be public is there too.
